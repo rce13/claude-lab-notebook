@@ -17,7 +17,7 @@ Claude Code stores every interaction, tool call, and error in session transcript
 ### 1. Get the Plugin
 
 ```bash
-git clone https://github.com/ytongu/claude-lab-notebook.git ~/.claude/plugins/claude-lab-notebook
+git clone https://github.com/rce13/claude-lab-notebook.git ~/.claude/plugins/claude-lab-notebook
 ```
 
 ### 2. Verify

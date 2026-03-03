@@ -26,7 +26,7 @@ Claude Codeのセッション履歴には全てのtrial-and-errorが記録され
 ## インストール
 
 ```bash
-git clone https://github.com/ytongu/claude-lab-notebook.git ~/.claude/plugins/claude-lab-notebook
+git clone https://github.com/rce13/claude-lab-notebook.git ~/.claude/plugins/claude-lab-notebook
 ```
 
 ## 使い方

@@ -17,7 +17,7 @@ Claude Codeのセッション履歴（`~/.claude/projects/` 以下のJSONLファ
 ### 1. プラグインの取得
 
 ```bash
-git clone https://github.com/ytongu/claude-lab-notebook.git ~/.claude/plugins/claude-lab-notebook
+git clone https://github.com/rce13/claude-lab-notebook.git ~/.claude/plugins/claude-lab-notebook
 ```
 
 ### 2. 動作確認
