@@ -1,0 +1,8 @@
+{
+  "name": "claude-lab-notebook",
+  "description": "Generate wet-lab-style research notebooks from Claude Code session history. Records objectives, methods, results, failures, and trial-and-error process.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ytongu"
+  }
+}
